@@ -1,0 +1,20 @@
+{
+  "name": "pypsexec",
+  "package": "pypsexec",
+  "version": "1.0.0",
+  "title": "مكتبة pypsexec للغة APL",
+  "description": "مكتبة pypsexec للغة APL. كلمات عربية للغة APL تلف حزمة pypsexec.",
+  "entry": "pypsexec_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pypsexec"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pypsexec"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pypsexec"
+}
